@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Dental Sonrisa Vital - Salud y Estética</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Open+Sans:wght@400;600&display=swap');
+        
+        body {
+            font-family: 'Open Sans', sans-serif;
+        }
+        h1, h2, h3, .font-title {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .medical-blue { background-color: #0047AB; }
+        .medical-light { background-color: #E0F7FA; }
+        .text-medical-blue { color: #0047AB; }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <!-- TOP BAR -->
+    <div class="bg-slate-100 py-2 border-b hidden md:block">
+        <div class="container mx-auto px-4 flex justify-between items-center text-sm">
+            <div>
+                <i class="fas fa-location-dot text-medical-blue mr-2"></i> Calle Principal 123, San Salvador
+            </div>
+            <div class="flex gap-4">
+                <a href="tel:+123456789" class="hover:text-medical-blue transition"><i class="fas fa-phone mr-1"></i> +123 456 789</a>
+                <a href="#" class="hover:text-medical-blue transition"><i class="fab fa-whatsapp mr-1 text-green-600"></i> WhatsApp Directo</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- HEADER / NAV -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="w-10 h-10 medical-blue rounded-lg flex items-center justify-center text-white">
+                    <i class="fas fa-tooth text-xl"></i>
+                </div>
+                <span class="text-xl font-bold text-medical-blue tracking-tight">SONRISA VITAL</span>
+            </div>
+            
+            <div class="hidden lg:flex gap-8 font-semibold text-slate-600">
+                <a href="#inicio" class="hover:text-medical-blue transition">Inicio</a>
+                <a href="#servicios" class="hover:text-medical-blue transition">Servicios</a>
+                <a href="#equipo" class="hover:text-medical-blue transition">Especialistas</a>
+                <a href="#contacto" class="hover:text-medical-blue transition">Contacto</a>
+            </div>
+
+            <a href="#agenda" class="medical-blue text-white px-6 py-2 rounded-full font-bold hover:bg-blue-800 transition shadow-lg">
+                AGENDAR CITA
+            </a>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="inicio" class="relative bg-slate-200 min-h-[600px] flex items-center overflow-hidden">
+        <!-- Background Overlay / Image Placeholder -->
+        <div class="absolute inset-0 z-0 opacity-40">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80" alt="Consultorio dental moderno" class="w-full h-full object-cover">
+        </div>
+        
+        <div class="container mx-auto px-4 relative z-10 py-20">
+            <div class="max-w-2xl">
+                <span class="bg-white text-medical-blue px-4 py-1 rounded-full text-sm font-bold shadow-sm mb-4 inline-block">
+                    🦷 Cuidamos tu salud bucal en El Salvador
+                </span>
+                <h1 class="text-4xl md:text-6xl font-bold text-slate-900 leading-tight mb-6">
+                    Tu sonrisa en manos de <span class="text-medical-blue">expertos certificados.</span>
+                </h1>
+                <p class="text-lg text-slate-700 mb-8 leading-relaxed">
+                    Tecnología de vanguardia y atención personalizada para que vuelvas a sonreír con seguridad. Especialistas en estética, implantes y ortodoncia.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <button class="medical-blue text-white px-8 py-4 rounded-xl font-bold text-lg hover:scale-105 transition shadow-xl">
+                        Agenda tu Valoración
+                    </button>
+                    <button class="bg-white border-2 border-medical-blue text-medical-blue px-8 py-4 rounded-xl font-bold text-lg hover:bg-blue-50 transition">
+                        Ver Servicios
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Servicios Odontológicos</h2>
+                <div class="w-20 h-1 medical-blue mx-auto mb-4"></div>
+                <p class="text-slate-600 max-w-xl mx-auto">Ofrecemos una gama completa de tratamientos diseñados para cada etapa de tu vida.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Servicio 1 -->
+                <div class="p-8 border border-slate-100 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition duration-300 bg-white text-center">
+                    <div class="w-16 h-16 medical-light rounded-2xl flex items-center justify-center text-medical-blue mx-auto mb-6 text-2xl">
+                        <i class="fas fa-wand-sparkles"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Estética Dental</h3>
+                    <p class="text-slate-500 text-sm">Blanqueamientos y carillas para una sonrisa radiante y perfecta.</p>
+                </div>
+                <!-- Servicio 2 -->
+                <div class="p-8 border border-slate-100 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition duration-300 bg-white text-center">
+                    <div class="w-16 h-16 medical-light rounded-2xl flex items-center justify-center text-medical-blue mx-auto mb-6 text-2xl">
+                        <i class="fas fa-teeth-open"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Ortodoncia</h3>
+                    <p class="text-slate-500 text-sm">Brackets e Invisalign para alinear tus dientes de forma invisible.</p>
+                </div>
+                <!-- Servicio 3 -->
+                <div class="p-8 border border-slate-100 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition duration-300 bg-white text-center">
+                    <div class="w-16 h-16 medical-light rounded-2xl flex items-center justify-center text-medical-blue mx-auto mb-6 text-2xl">
+                        <i class="fas fa-tooth"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Implantes</h3>
+                    <p class="text-slate-500 text-sm">Restauramos la funcionalidad y estética de tus piezas perdidas.</p>
+                </div>
+                <!-- Servicio 4 -->
+                <div class="p-8 border border-slate-100 rounded-3xl shadow-sm hover:shadow-xl hover:-translate-y-2 transition duration-300 bg-white text-center">
+                    <div class="w-16 h-16 medical-light rounded-2xl flex items-center justify-center text-medical-blue mx-auto mb-6 text-2xl">
+                        <i class="fas fa-shield-halved"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Prevención</h3>
+                    <p class="text-slate-500 text-sm">Limpiezas profundas y revisiones periódicas para evitar problemas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- POR QUÉ ELEGIRNOS -->
+    <section class="py-20 bg-slate-50">
+        <div class="container mx-auto px-4 flex flex-col lg:flex-row items-center gap-12">
+            <div class="lg:w-1/2">
+                <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Tecnología dental" class="rounded-3xl shadow-2xl">
+            </div>
+            <div class="lg:w-1/2">
+                <h2 class="text-3xl font-bold mb-6 italic">Tu bienestar es nuestra prioridad número uno.</h2>
+                <p class="text-slate-600 mb-8">Utilizamos tecnología de punta y protocolos de higiene rigurosos para garantizar que tu visita sea cómoda, segura y eficiente.</p>
+                
+                <div class="space-y-4">
+                    <div class="flex items-start gap-4">
+                        <div class="text-green-500 text-xl mt-1"><i class="fas fa-check-circle"></i></div>
+                        <div>
+                            <h4 class="font-bold">Tecnología 3D Digital</h4>
+                            <p class="text-slate-500 text-sm">Diagnósticos precisos para tratamientos más rápidos.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="text-green-500 text-xl mt-1"><i class="fas fa-check-circle"></i></div>
+                        <div>
+                            <h4 class="font-bold">Especialistas Certificados</h4>
+                            <p class="text-slate-500 text-sm">Doctores con postgrado en diversas áreas odontológicas.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="text-green-500 text-xl mt-1"><i class="fas fa-check-circle"></i></div>
+                        <div>
+                            <h4 class="font-bold">Financiamiento Flexible</h4>
+                            <p class="text-slate-500 text-sm">Planes de pago adaptados a tu presupuesto.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIOS (Social Proof) -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">Pacientes Felices</h2>
+                <p class="text-slate-500">Más de 500 transformaciones de sonrisa este año.</p>
+            </div>
+            
+            <div class="max-w-4xl mx-auto bg-medical-light p-10 rounded-[3rem] text-center relative">
+                <div class="text-6xl text-blue-200 absolute top-4 left-10 opacity-50"><i class="fas fa-quote-left"></i></div>
+                <p class="text-xl italic text-slate-700 mb-8 relative z-10">
+                    "Excelente atención de principio a fin. El blanqueamiento superó mis expectativas y el equipo es increíblemente amable. ¡Por fin encontré mi dentista de confianza!"
+                </p>
+                <div class="font-bold text-medical-blue">— Maria G., Paciente en [Ciudad]</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER / CONTACTO -->
+    <footer id="contacto" class="bg-slate-900 text-white pt-20 pb-10">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <div>
+                    <div class="flex items-center gap-2 mb-6">
+                        <div class="w-8 h-8 bg-white rounded flex items-center justify-center text-slate-900">
+                            <i class="fas fa-tooth"></i>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight">SONRISA VITAL</span>
+                    </div>
+                    <p class="text-slate-400 text-sm">Comprometidos con la salud dental de nuestra comunidad a través de la innovación y la calidez humana.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-bold mb-6 border-l-4 border-medical-blue pl-4">Horarios</h4>
+                    <ul class="text-slate-400 text-sm space-y-2">
+                        <li>Lun - Vie: 9:00 AM - 7:00 PM</li>
+                        <li>Sábados: 10:00 AM - 2:00 PM</li>
+                        <li>Domingos: Cerrado</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-6 border-l-4 border-medical-blue pl-4">Ubicación</h4>
+                    <ul class="text-slate-400 text-sm space-y-4">
+                        <li><i class="fas fa-map-marker-alt text-medical-blue mr-2"></i> Av. Dental #456, [Ciudad]</li>
+                        <li><i class="fas fa-envelope text-medical-blue mr-2"></i> citas@sonrisavital.com</li>
+                        <li><i class="fas fa-phone text-medical-blue mr-2"></i> +123 456 789</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold mb-6 border-l-4 border-medical-blue pl-4">Síguenos</h4>
+                    <div class="flex gap-4 text-2xl">
+                        <a href="#" class="hover:text-medical-blue"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hover:text-medical-blue"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-medical-blue"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-slate-800 pt-8 text-center text-slate-500 text-xs">
+                &copy; 2026 Clínica Dental Sonrisa Vital. Todos los derechos reservados. 
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTONES FLOTANTES (Optimización Móvil) -->
+    <div class="fixed bottom-6 right-6 flex flex-col gap-4 z-50">
+        <a href="https://wa.me/yournumber" class="bg-green-500 text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition text-2xl">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+</body>
+</html>
